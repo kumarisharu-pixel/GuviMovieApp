@@ -3,8 +3,24 @@ body {
   margin: 0;
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
     sans-serif;
-  background: #1c2a4c;
+background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
   color: #e5e7eb;
+}
+
+.header-poster {
+  width: 100%;
+  height: 430px;       
+  margin-bottom: 1rem;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.header-poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;     
+  display: block;
 }
 
 .app {
@@ -90,9 +106,13 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: space-between;    
-  height: 100%;                      
-  min-height: 200px;                 
+                      
+  min-height: 300px; 
+  max-height: 500px;                
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+.movie-card:hover {
+  transform: scale(1.12) translateY(-5px);
 }
 
 .movie-card img {

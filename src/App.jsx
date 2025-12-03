@@ -10,7 +10,7 @@ function App() {
       <header className="app-header">
         <h1>Movies Search App</h1>
         <nav>
-          <Link to="/">Search</Link>
+          
           <Link to="/favorites">Favorites</Link>
         </nav>
       </header>
